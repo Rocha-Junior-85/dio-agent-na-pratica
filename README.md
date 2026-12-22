@@ -74,24 +74,24 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1023" height="702" alt="image" src="https://github.com/user-attachments/assets/ab3bda03-df72-40df-9cfa-c954ea8dcea6" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="975" height="552" alt="image" src="https://github.com/user-attachments/assets/2c067b05-76d5-4b13-a0fd-ffdcafd3473d" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="973" height="446" alt="image" src="https://github.com/user-attachments/assets/041eb844-6492-43b5-be07-035f45d24345" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="983" height="468" alt="image" src="https://github.com/user-attachments/assets/1f9f74e9-f01d-4d06-9f26-bae0bfb6a061" />
+
+> Nota: Usei o Antigravity (Gemini Helium - High) para esse estudo.
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi muito satisfatório fazer esse projeto e colaborar com este conteúdo.
